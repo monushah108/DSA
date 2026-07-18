@@ -73,3 +73,95 @@
 // };
 
 // console.log(rearrangeArray(nums));
+
+/* 1. Two Sum */
+// let nums = [2, 7, 11, 15];
+// var twoSum = function (nums, target) {
+//   let n = nums.length;
+//   let left = 0,
+//     right = n - 1;
+
+//   while (left < right) {
+//     let sum = nums[left] + nums[right];
+
+//     if (sum == target) {
+//       return nums[right];
+//     } else if (left < n) left++;
+//     else right--;
+//   }
+
+//   return nums[left];
+// };
+// console.log(twoSum(nums, 9));
+
+/* 73. Set Matrix Zeroes */
+
+// let matrix = [
+//   [0, 1, 2, 0],
+//   [3, 4, 5, 2],
+//   [1, 3, 1, 5],
+// ];
+
+// var setZeroes = function (matrix) {
+//   const col = new Map();
+//   let n = matrix.length;
+//   for (let i = 0; i < n; i++) {
+//     for (let j = 0; j < n; j++) {
+//       if (matrix[i][j] == 0) {
+//         col.set(i, j);
+//         console.log(matrix[i][j] == 0, matrix[i][j]);
+//       }
+//     }
+//   }
+
+//   return col;
+// };
+// MSG : NOT SOLVED
+// console.log(setZeroes(matrix));
+
+/* 54. Spiral Matrix */
+
+// let matrix = [
+//   [1, 2, 3],
+//   [4, 5, 6],
+//   [7, 8, 9],
+// ];
+
+// var rotate = function (matrix) {
+//   const n = matrix.length;
+//   for (let i = 0; i < n; i++) {
+//     for (let j = i + 1; j < n; j++) {
+//       let temp = matrix[i][j];
+//       matrix[i][j] = matrix[j][i];
+//       matrix[j][i] = temp;
+//     }
+//   }
+
+//   for (let i = 0; i < n; i++) {
+//     matrix[i].reverse();
+//   }
+// };
+
+// console.log(rotate(matrix));
+// console.log(matrix);
+
+/* 
+
+560. Subarray Sum Equals K */
+
+let nums = [1, 2, 3],
+  k = 3;
+var subarraySum = function (nums, k) {
+  let n = nums.length;
+  let maxSub = 0;
+  let len = 0;
+  for (let i = 0; i < n; i++) {
+    maxSub += nums[i];
+    len++;
+    if (maxSub == k) {
+      return len;
+    }
+  }
+};
+
+console.log(subarraySum(nums, k));
