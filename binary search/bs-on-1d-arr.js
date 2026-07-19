@@ -36,3 +36,19 @@
 // }
 
 // console.log(lowerBound(nums, x));
+let nums = [3, 5, 8, 15, 19],
+  x = 3;
+function upperBound(nums, x) {
+  let low = 0,
+    high = nums.length - 1;
+  while (low <= high) {
+    let mid = Math.floor((low + high) / 2);
+
+    if (nums[mid] <= x) {
+      low = mid + 1;
+    } else high = mid - 1;
+  }
+  return low;
+}
+
+console.log(upperBound(nums, x));
