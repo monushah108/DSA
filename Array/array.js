@@ -189,3 +189,25 @@ find missing number
 //   return max;
 // }
 // console.log(maxSubArray(nums));
+
+// second largest element
+
+// const nums = [8, 8, 7, 6, 5];
+
+// Output: 7
+
+// Given an array of integers nums, return the second-largest element in the array. If the second-largest element does not exist, return -1.
+
+// function secondLargestElement(nums) {
+//   let sorNums = nums.sort((a, b) => a - b);
+
+//   let lar = -1;
+//   for (let i = 0; i < sorNums.length; i++) {
+//     if (sorNums[i + 1] > sorNums[i]) lar = i;
+//   }
+
+//   if (!sorNums[lar]) return -1;
+//   return sorNums[lar];
+// }
+
+// console.log(secondLargestElement(nums));
