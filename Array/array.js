@@ -199,15 +199,45 @@ find missing number
 // Given an array of integers nums, return the second-largest element in the array. If the second-largest element does not exist, return -1.
 
 // function secondLargestElement(nums) {
-//   let sorNums = nums.sort((a, b) => a - b);
+//    let sortedNums = nums.sort((a, b) => b - a);
 
-//   let lar = -1;
-//   for (let i = 0; i < sorNums.length; i++) {
-//     if (sorNums[i + 1] > sorNums[i]) lar = i;
+//   for (let i = 1; i < sortedNums.length; i++) {
+//     if (sortedNums[i] < sortedNums[i - 1]) {
+//       return sortedNums[i];
+//     }
 //   }
 
-//   if (!sorNums[lar]) return -1;
-//   return sorNums[lar];
+//    return -1;
+
 // }
 
 // console.log(secondLargestElement(nums));
+
+// Maximum Consecutive Ones
+
+// Given a binary array nums, return the maximum number of consecutive 1s in the array.
+// A binary array is an array that contains only 0s and 1s.
+
+// const nums = [1, 1, 0, 0, 1, 1, 1, 0];
+
+// Output: 3;
+
+var findMaxConsecutiveOnes = function (nums) {
+  const n = nums.length;
+  let max = 0;
+  let count = 0;
+  let k = 0;
+  for (let i = 0; i < n; i++) {
+    if (nums[k] == nums[i] && nums[i] > 0) {
+      count++;
+    } else if (nums[k] != nums[i]) {
+      k = i;
+      max = Math.max(max, count);
+      count = 1;
+    }
+  }
+  max = Math.max(max, count);
+  return max;
+};
+
+console.log(findMaxConsecutiveOnes(nums));
