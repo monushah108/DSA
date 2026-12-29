@@ -222,22 +222,43 @@ find missing number
 
 // Output: 3;
 
-var findMaxConsecutiveOnes = function (nums) {
-  const n = nums.length;
-  let max = 0;
-  let count = 0;
-  let k = 0;
-  for (let i = 0; i < n; i++) {
-    if (nums[k] == nums[i] && nums[i] > 0) {
-      count++;
-    } else if (nums[k] != nums[i]) {
-      k = i;
-      max = Math.max(max, count);
-      count = 1;
-    }
-  }
-  max = Math.max(max, count);
-  return max;
-};
+// var findMaxConsecutiveOnes = function (nums) {
+//   const n = nums.length;
+//   let max = 0;
+//   let count = 0;
+//   let k = 0;
+//   for (let i = 0; i < n; i++) {
+//     if (nums[k] == nums[i] && nums[i] > 0) {
+//       count++;
+//     } else if (nums[k] != nums[i]) {
+//       k = i;
+//       max = Math.max(max, count);
+//       count = 1;
+//     }
+//   }
+//   max = Math.max(max, count);
+//   return max;
+// };
 
-console.log(findMaxConsecutiveOnes(nums));
+// console.log(findMaxConsecutiveOnes(nums));
+
+// Left Rotate Array by One
+
+// Given an integer array nums, rotate the array to the left by one.
+
+// Note: There is no need to return anything, just modify the given array.
+// let nums = [1, 2, 3, 4, 5];
+
+// Output: [2, 3, 4, 5, 1]
+
+// function rotateArrayByOne(arr) {
+//   const n = arr.length;
+//   let temp = arr[0];
+//   for (let i = 1; i < n; i++) {
+//     arr[i - 1] = arr[i];
+//   }
+//   arr[n - 1] = temp;
+//   return arr;
+// }
+
+// console.log(rotateArrayByOne(nums));
