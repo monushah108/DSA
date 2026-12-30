@@ -149,19 +149,53 @@
 
 560. Subarray Sum Equals K */
 
-let nums = [1, 2, 3],
-  k = 3;
-var subarraySum = function (nums, k) {
-  let n = nums.length;
-  let maxSub = 0;
-  let len = 0;
-  for (let i = 0; i < n; i++) {
-    maxSub += nums[i];
-    len++;
-    if (maxSub == k) {
-      return len;
-    }
-  }
-};
+// let nums = [1, 2, 3],
+//   k = 3;
+// var subarraySum = function (nums, k) {
+//   let n = nums.length;
+//   let maxSub = 0;
+//   let len = 0;
+//   for (let i = 0; i < n; i++) {
+//     maxSub += nums[i];
+//     len++;
+//     if (maxSub == k) {
+//       return len;
+//     }
+//   }
+// };
 
-console.log(subarraySum(nums, k));
+// console.log(subarraySum(nums, k));
+
+// Majority Element-I
+
+// Given an integer array nums of size n, return the majority element of the array.
+
+// The majority element of an array is an element that appears more than n/2 times in the array. The array is guaranteed to have a majority element.
+
+// let nums = [7, 0, 0, 1, 7, 7, 2, 7, 7];
+
+// Output: 7
+
+// function majorityElement(nums) {
+//   let cnt = 0;
+//   let el = 0;
+//   let n = nums.length;
+//   for (let i = 0; i < n; i++) {
+//     if (cnt == 0) {
+//       cnt++;
+//       el = nums[i];
+//     } else if (nums[i] == el) {
+//       cnt++;
+//     } else {
+//       cnt--;
+//     }
+//   }
+
+//   let cnt1 = 0;
+//   for (let i = 0; i < n; i++) {
+//     if (nums[i] == el) cnt1++;
+//   }
+
+//   if (cnt1 > n / 2) return el;
+// }
+// console.log(majorityElement(nums));

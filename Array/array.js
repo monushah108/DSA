@@ -307,3 +307,7 @@ find missing number
 //   return i + 1;
 // }
 // console.log(removeDuplicates(nums));
+
+//  Intersection of two sorted arrays
+
+// had not done
