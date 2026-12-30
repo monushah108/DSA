@@ -310,4 +310,24 @@ find missing number
 
 //  Intersection of two sorted arrays
 
-// had not done
+// let nums1 = [1, 2, 2, 3, 3, 3],
+//   nums2 = [2, 3, 3, 4, 5, 7];
+
+// function intersectionArray(nums1, nums2) {
+//   const firstSet = new Set(nums1);
+//   const intersectionSet = new Set();
+
+//   for (const value of nums2) {
+//     if (firstSet.has(value)) {
+//       intersectionSet.add(value);
+//     }
+//   }
+
+//   const intersectionResult = Array.from(intersectionSet);
+
+//   intersectionResult.sort((a, b) => a - b);
+
+//   return intersectionResult;
+// }
+
+// console.log(intersectionArray(nums1, nums2));
