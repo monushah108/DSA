@@ -262,3 +262,48 @@ find missing number
 // }
 
 // console.log(rotateArrayByOne(nums));
+
+// let nums = [3, 4, 1, 5, 3, -5],
+//   k = 8;
+// function rotateArray(arr, k) {
+//   const n = arr.length;
+
+//   for (let i = 0; i < k; i++) {
+//     let temp = arr[0];
+//     for (let i = 1; i < n; i++) {
+//       arr[i - 1] = arr[i];
+//     }
+//     arr[n - 1] = temp;
+//   }
+
+//   return arr;
+// }
+// console.log(rotateArray(nums, k));
+
+// Remove duplicates from sorted array
+
+// Given an integer array nums sorted in non-decreasing order, remove all duplicates in-place so that each unique element appears only once.
+
+// Return the number of unique elements in the array.
+
+// If the number of unique elements be k, then,
+
+// Change the array nums such that the first k elements of nums contain the unique values in the order that they were present originally.
+// The remaining elements, as well as the size of the array does not matter in terms of correctness.
+// The driver code will assess correctness by printing and checking only the first k elements of the modified array.
+// An array sorted in non-decreasing order is an array where every element to the right of an element is either equal to or greater in value than that element.
+
+// let nums = [0, 0, 3, 3, 5, 6];
+
+// // Output: 4
+
+// function removeDuplicates(nums) {
+//   let i = 0;
+//   for (let j = 1; j < nums.length; j++) {
+//     if (nums[i + 1] != nums[j]) {
+//       i++;
+//     }
+//   }
+//   return i + 1;
+// }
+// console.log(removeDuplicates(nums));
