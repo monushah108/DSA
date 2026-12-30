@@ -199,3 +199,22 @@
 //   if (cnt1 > n / 2) return el;
 // }
 // console.log(majorityElement(nums));
+
+// let nums = [1, 2, 5, 3, 1, 2];
+
+// Output: [5, 3, 2]
+// function leaders(nums) {
+//   let arr = [];
+//   let n = nums.length;
+//   let max = 0;
+
+//   for (let i = n; i > 0; i--) {
+//     if (max < nums[i]) {
+//       arr.push(nums[i]);
+//       max = nums[i];
+//     }
+//   }
+//   return arr;
+// }
+
+// console.log(leaders(nums));
