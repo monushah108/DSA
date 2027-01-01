@@ -281,19 +281,34 @@ The Pascal's Triangle is as follows:
 Thus, value at row 4 and column 2 = 3
 */
 
-function pascalTriangleI(numRows) {
-  let result = [];
+// function pascalTriangleI(numRows) {
+//   let result = [];
 
-  for (let i = 0; i < numRows; i++) {
-    let row = Array(i + 1).fill(1);
+//   for (let i = 0; i < numRows; i++) {
+//     let row = Array(i + 1).fill(1);
 
-    for (let j = 1; j < i; j++) {
-      row[j] = result[i - 1][j] + result[i - 1][j - 1];
-    }
+//     for (let j = 1; j < i; j++) {
+//       row[j] = result[i - 1][j] + result[i - 1][j - 1];
+//     }
 
-    result.push(row);
-  }
+//     result.push(row);
+//   }
 
-  return result;
-}
-console.log(pascalTriangleI(4));
+//   return result;
+// }
+// console.log(pascalTriangleI(4));
+
+// pascal Triangle nCr
+
+// function pascalTriangle(r, c) {
+//   let ans = 1;
+
+//   for (let i = 0; i < c; i++) {
+//     ans = ans * (r - i);
+//     ans = ans / (i + 1);
+//   }
+
+//   return ans;
+// }
+
+// console.log(pascalTriangle(4, 2));
