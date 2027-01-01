@@ -261,3 +261,39 @@
 //   return arr;
 // }
 // console.log(spiralOrder(matrix));
+
+/*
+ Pascal's Triangle I
+Pascal[r][c]=Pascal[r−1][c−1]+Pascal[r−1][c]
+
+where indexing is 1-based
+Example 1:
+Input: r = 4, c = 2
+Output: 3
+Explanation:
+The Pascal's Triangle is as follows:
+
+1
+1 1
+1 2 1
+1 3 3 1
+
+Thus, value at row 4 and column 2 = 3
+*/
+
+function pascalTriangleI(numRows) {
+  let result = [];
+
+  for (let i = 0; i < numRows; i++) {
+    let row = Array(i + 1).fill(1);
+
+    for (let j = 1; j < i; j++) {
+      row[j] = result[i - 1][j] + result[i - 1][j - 1];
+    }
+
+    result.push(row);
+  }
+
+  return result;
+}
+console.log(pascalTriangleI(4));
