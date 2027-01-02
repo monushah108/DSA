@@ -328,3 +328,19 @@ Thus, value at row 4 and column 2 = 3
 // }
 
 // console.log(pascalTriangleII(4));
+
+// pascal row list print
+// function getRow(row) {
+//   let ans = 1;
+//   let result = [];
+//   for (let col = 1; col < row; col++) {
+//     ans = ans * (row - col);
+//     ans = ans / col;
+//     result.push(ans);
+//   }
+//   result.unshift(1);
+
+//   return result;
+// }
+
+// console.log(getRow(3));
