@@ -344,3 +344,17 @@ Thus, value at row 4 and column 2 = 3
 // }
 
 // console.log(getRow(3));
+
+// 48. Rotate Image
+let matrix = [
+  [1, 2, 3],
+  [4, 5, 6],
+  [7, 8, 9],
+];
+// Output: [[7,4,1],[8,5,2],[9,6,3]]
+
+function rotate(matrix) {
+  const n = matrix.length;
+}
+
+console.log(rotate(matrix));
