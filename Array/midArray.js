@@ -312,3 +312,19 @@ Thus, value at row 4 and column 2 = 3
 // }
 
 // console.log(pascalTriangle(4, 2));
+
+// function pascalTriangleIII(r) {
+//   let result = [];
+//   for (let i = 0; i < r; i++) {
+//     let row = Array(i + 1).fill(1);
+
+//     for (let j = 1; j < i; j++) {
+//       row[j] = result[i - 1][j] + result[i - 1][j - 1];
+//     }
+
+//     result.push(row);
+//   }
+//   return result[r - 1];
+// }
+
+// console.log(pascalTriangleII(4));
